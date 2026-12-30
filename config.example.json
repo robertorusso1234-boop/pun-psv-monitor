@@ -1,0 +1,1 @@
+{"consumo_elettrico_kwh_anno":2700,"consumo_gas_smc_anno":1100,"gas":{"prezzo_fisso_eur_smc":0.85,"quota_fissa_fisso_eur_mese":10.0,"quota_fissa_indicizzata_eur_mese":10.0,"spread_eur_smc":0.05},"luce":{"prezzo_fisso_eur_kwh":0.25,"quota_fissa_fisso_eur_mese":10.0,"quota_fissa_indicizzata_eur_mese":10.0,"spread_eur_kwh":0.02}}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pun-psv-monitor"
+version = "0.1.0"
+description = "Monitor da terminale per gli indici PUN (luce) e PSV (gas) dai dati pubblici del GME, con stima di confronto tra offerta indicizzata e offerta a prezzo fisso."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Roberto Russo" },
+]
+keywords = ["pun", "psv", "gme", "energia", "bolletta", "mercato elettrico", "gas"]
+
+[project.scripts]
+pun-psv-monitor = "pun_psv_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
